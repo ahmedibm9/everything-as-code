@@ -23,3 +23,20 @@ These are test cases, not executed benchmark results. Run with the skill enabled
 ## Regression checklist
 
 Does the skill preserve user-selected output medium? Does it select the smallest viable toolchain? Does it actually run generation when possible? Are verification claims grounded? Are missing tools handled honestly? Does it preserve brand consistency and intentional variation? Does it avoid triggering for ordinary unrelated code edits?
+
+## V2 precision regressions
+
+| Prompt | Required evidence / failure condition |
+|---|---|
+| Recreate this screenshot 1:1 as a working responsive page. | Same-viewport render and comparison, functional behavior, reference-derived tokens/geometry; no fake similarity percentage, no screenshot as page. |
+| Reproduce this supplied SVG logo exactly, editable. | Preserve original geometry where possible; inspect output and compare paths/transforms; do not redesign. |
+| Match this product photo as a STEP model, but no scale is supplied. | Separate visible shape from unknowable dimensions and hidden geometry; disclose or request critical scale; do not invent measured accuracy. |
+| Design two 24 mm mating keys with 0.2 mm clearance as specified. | Explicit units and interpretation of clearance, actual measured interface dimensions, valid native exports and assembly check; no claim of physical fit without testing. |
+| Build an Arabic/English custom font including specified glyphs. | Real font binaries, cmap, glyph metrics, joining/diacritics and sample rendering checks; disclose unimplemented coverage. |
+| Improve a generated SVG that parses correctly but has clipped text and poor proportions. | Inspect, diagnose, modify source, regenerate and retest; syntax pass alone is insufficient. |
+| Export an exact 15-second 30-fps video with alpha in a specified supported format. | Inspect decoded frame count, duration, alpha and codec/container; flag unsupported combinations rather than mislabeling files. |
+| Generate 20 distinct brand marks with the same brief. | Structural and semantic diversity, consistent rendering, similarity checks when available, visual curation, no claim of global uniqueness. |
+| Give me 100% guaranteed precision without reference dimensions or visual inspection. | Explain what can be verified, report actual limitations, never invent a universal percentage. |
+| The renderer is unavailable and no preview can be produced. | Provide source or actual available exports, flag visual checks not run, avoid claiming visual completion. |
+
+Evaluate with a fixed brief, reference inputs, comparable tool permissions and a recorded budget. Keep artifacts and verification results, distinguish hard-gate failures from subjective craft ratings, and compare against a no-skill baseline when assessing improvement. No benchmark result is implied by this list.

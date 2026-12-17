@@ -31,3 +31,7 @@ Use relevant checks only. Actual evidence matters; do not report a check as pass
 - **Source only / blocked**: generator or design exists, but final target export was not produced. Provide requirements and reproduction steps without misrepresenting completion.
 
 Physical safety, electrical safety, trademark rights, manufacturing and compliance require specialist review as appropriate. Never equate automated checks with certification.
+
+## Precision-specific checks
+
+For exact references, include actual measured or visually reviewed differences and comparison conditions. For native exports, reopen or round-trip the output and verify critical properties rather than testing only the generator's intermediate representation. For precision CAD distinguish design tolerance, tessellation tolerance and fabrication tolerance. For visual designs inspect reference-aligned renders, typography and optical balance. Treat a failed critical check as blocking regardless of aggregate quality. Record actual tool/command or inspection method, observed result and pass/fail/not run. Do not claim a percentage without defining the metric and comparison conditions.
