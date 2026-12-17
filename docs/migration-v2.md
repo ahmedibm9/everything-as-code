@@ -1,0 +1,3 @@
+# Migration from V2
+
+V2 `everything-as-code` is not overwritten. Back up your existing installed copy. Install V3 folders separately; if V2 remains active and overlaps, disable/remove only that installed copy yourself, or invoke V3 by exact name. V3 preserves the V2 precision, diversity and verification principles in Core, adds specialist instructions and explicit handoffs, and moves evaluation scenarios to the repository-level `evals/` directory. No runtime or generated executable is needed. To roll back, remove only the V3 folders you installed and restore/enable the backed-up V2. Do not delete unrelated skills.

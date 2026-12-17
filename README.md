@@ -1,41 +1,44 @@
-# Everything as Code — Precision Edition v2.0.0
+# Everything as Code V3.0.0 — Modular Precision Edition
 
-A normal, portable Agent Skill for high-fidelity code-driven production. All files are Markdown. No independent CLI, daemon, capability engine, server, installer, runtime, automatic skill discovery or dependency bundle is included. It directs the host agent to use its existing tools and available specialist libraries, and to verify actual outputs.
+A portable library of 22 Agent Skills (one Core and 21 independent specialists). Turn ideas into real, editable, functional artifacts with the highest demonstrable precision. No custom runtime, CLI, MCP server, application or installer. Code-first by default; strict code-only on request. All shipped files are instructions, documentation or evaluation data; external tools may still be needed for individual tasks.
 
-## Installation
+**Release status:** local, statically validated preview. Cross-agent runtime benchmarks are not executed; see [validation report](docs/validation-report.md). Not published or deployed. V2 preserved.
 
-Extract the ZIP and copy the entire `everything-as-code` folder to the skills directory for your agent. Replace v1 only after backing up any local edits.
+## Quick start
+1. Extract the archive. Copy the individual folders from `skills/` into your agent's skills location (not the enclosing repository). See [installation](docs/installation.md).
+2. Invoke `eac-core` for unfamiliar or cross-domain work, or a specific `eac-*` skill directly. Ask explicitly if automatic activation misses.
+3. Provide your desired deliverable, references, dimensions, platform and acceptance criteria. Example: “Use eac-core, eac-cad-manufacturing and eac-games-interactive. Create editable STEP/STL and working exploded-view viewer. Measure exported dimensions; report untested checks.”
 
-| Agent | Project-level folder | User-level folder |
-|---|---|---|
-| Codex | `.agents/skills/` | `~/.agents/skills/` |
-| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
-| OpenCode | `.opencode/skills/` | `~/.config/opencode/skills/` |
+## Skill catalog
+- [`eac-3d-modeling`](skills/eac-3d-modeling/SKILL.md)
+- [`eac-animation`](skills/eac-animation/SKILL.md)
+- [`eac-architecture-interiors`](skills/eac-architecture-interiors/SKILL.md)
+- [`eac-audio-music`](skills/eac-audio-music/SKILL.md)
+- [`eac-cad-manufacturing`](skills/eac-cad-manufacturing/SKILL.md)
+- [`eac-cgi-rendering`](skills/eac-cgi-rendering/SKILL.md)
+- [`eac-core`](skills/eac-core/SKILL.md)
+- [`eac-data-visualization`](skills/eac-data-visualization/SKILL.md)
+- [`eac-diagrams-architecture`](skills/eac-diagrams-architecture/SKILL.md)
+- [`eac-documents-publishing`](skills/eac-documents-publishing/SKILL.md)
+- [`eac-electronics-robotics`](skills/eac-electronics-robotics/SKILL.md)
+- [`eac-games-interactive`](skills/eac-games-interactive/SKILL.md)
+- [`eac-generative-art`](skills/eac-generative-art/SKILL.md)
+- [`eac-graphic-design`](skills/eac-graphic-design/SKILL.md)
+- [`eac-maps-gis`](skills/eac-maps-gis/SKILL.md)
+- [`eac-packaging-physical`](skills/eac-packaging-physical/SKILL.md)
+- [`eac-presentations`](skills/eac-presentations/SKILL.md)
+- [`eac-science-simulation`](skills/eac-science-simulation/SKILL.md)
+- [`eac-textile-fabrication`](skills/eac-textile-fabrication/SKILL.md)
+- [`eac-typography`](skills/eac-typography/SKILL.md)
+- [`eac-ui-ux`](skills/eac-ui-ux/SKILL.md)
+- [`eac-video-production`](skills/eac-video-production/SKILL.md)
 
-`~` refers to the user's home folder (on Windows normally `%USERPROFILE%`). Reload the agent if necessary. Paths may vary with client version and configuration. Official references: https://agentskills.io/specification ; https://developers.openai.com/codex/skills/ ; https://code.claude.com/docs/en/skills ; https://opencode.ai/docs/skills/ . For any other compatible agent, use its documented skills installation process, or explicitly ask it to read SKILL.md and the relevant references.
+## Documentation
+- [Arabic guide](README.ar.md)
+- [Installation](docs/installation.md) and [compatibility](docs/compatibility.md)
+- [V2 migration](docs/migration-v2.md), [scope and limitations](docs/scope-and-limitations.md)
+- [Evaluation cases](evals/cases.md), [rubric](evals/rubric.md), [benchmark](evals/benchmark-protocol.md), [result template](evals/results-template.md)
+- [Approval traceability](docs/approval-traceability.md), [validation report](docs/validation-report.md)
 
-## Use
-
-Codex: `$everything-as-code` or select the skill. Claude Code: `/everything-as-code`. OpenCode: explicitly ask to load `everything-as-code`.
-
-General invocation:
-
-> Use everything-as-code. Produce the actual requested artifact through code with the highest achievable fidelity and professional quality. Preserve all references, exact requirements and native editability. Choose the most accurate suitable toolchain. Render, inspect, measure, correct and retest before delivery. Provide source, final usable files and an honest record of measured accuracy, tests and unresolved limitations.
-
-Add “Code-only: no image-generation APIs” when desired. For exact clones specify a reference and any measurable target or tolerance. For original designs request genuinely distinct concepts. Do not request artificial novelty for a faithful recreation.
-
-## Files
-
-- SKILL.md — core instructions and activation metadata.
-- references/precision-protocol.md — fidelity measurement, acceptance criteria, tolerances and iterative correction.
-- references/visual-craft.md — domain-specific professional visual quality.
-- references/tool-atlas.md — 30+ example production routes and how to discover others.
-- references/creative-diversity.md — distinct outputs and consistent identity.
-- references/verification.md — domain checks and evidence levels.
-- references/evals.md — manual regression prompts, not executed benchmark results.
-
-There are eight Markdown files including this README. No code needs to be executed to install the skill. Host agents may write and execute artifact-production code during tasks as authorized.
-
-## Release scope and limitations
-
-V2 strengthens precision contracts, measurable reference matching, engineering units and tolerances, visual craftsmanship, defect correction, round-trip export and truthful delivery gates. It removes the optional v1 integrity script to keep the distribution instructions-only. Tool availability, reference quality, permissions, model judgment and compute constrain results. No guaranteed universal accuracy percentage, worldwide uniqueness or physical certification. Package structure and internal links are checked; real task performance must be evaluated separately in each agent.
+## Universal invocation
+Activate the relevant EAC skills. Build the actual native artifact with code. Choose the highest-fidelity feasible toolchain. Define measurable requirements; render, inspect, measure, refine, reopen and retest. Deliver editable source, actual outputs, evidence and honest limitations. Do not claim precision that was not verified.

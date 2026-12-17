@@ -1,0 +1,7 @@
+# Evaluation rubric
+
+Hard gates (per fixture): correct medium/native format, parsing/reopen, exact content, mandatory dimensions/tolerances, required behavior, permissions and safety, evidence honesty. Every applicable gate must pass before a result is labeled verified. A missing tool is NOT TESTED / blocked, not PASS; report feasible and all-run denominators. Record reason for N/A. Activation is separate from artifact quality; a correct artifact without expected skill activation can pass artifact gates and fail activation.
+
+Applicable quality dimensions: requirement fidelity, precision, professional craft, editability, originality for creative tasks, reproducibility. Score each 1–5: 1 unusable; 2 major defects; 3 minimum met with notable defects; 4 professional with minor defects; 5 exceptional with substantiated evidence. Do not convert scores into precision percentages. Use blinded independent review where feasible; record reviewer count, disagreement and method. Mandatory craft thresholds are defined per fixture before runs.
+
+Proposed targets: 100% static structure validity; 90 written cases; at least 90% correct activation and at least 90% artifact hard-gate pass among feasible representative runs; 4/5 mean applicable quality; zero failed mandatory gates in verified outputs, fabricated evidence or unauthorized actions. Report numerator/denominator, confidence limitations and regressions; these are not demonstrated results. No runtime runs means activation and pass rates undefined, not zero or 100%.

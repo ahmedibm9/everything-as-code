@@ -35,3 +35,7 @@ Physical safety, electrical safety, trademark rights, manufacturing and complian
 ## Precision-specific checks
 
 For exact references, include actual measured or visually reviewed differences and comparison conditions. For native exports, reopen or round-trip the output and verify critical properties rather than testing only the generator's intermediate representation. For precision CAD distinguish design tolerance, tessellation tolerance and fabrication tolerance. For visual designs inspect reference-aligned renders, typography and optical balance. Treat a failed critical check as blocking regardless of aggregate quality. Record actual tool/command or inspection method, observed result and pass/fail/not run. Do not claim a percentage without defining the metric and comparison conditions.
+
+## Shared evidence record
+
+Use `requirement | target | observed | method/tool/version | status | evidence path/notes`. Status is PASS, FAIL, NOT TESTED, or NOT APPLICABLE (with reason). Record actual denominators and mandatory failures separately. A verified delivery has no failed or untested mandatory gate. When tools are missing, deliver only what is actually available and state the blocked export/check.

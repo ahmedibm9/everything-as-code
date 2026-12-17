@@ -1,0 +1,7 @@
+# Controlled benchmark protocol (not executed)
+
+Select 12 prompts before testing: X01–X06, D01-1, D07-2, D08-3, D11-1, D14-2, N05. Freeze actual local fixture assets and hashes; define required output and acceptance gates before both conditions. Three agents (Codex, Claude Code, OpenCode), 2 conditions (without EAC vs V3), 2 repetitions per prompt = 144 planned runs. Optional V2 comparison separately; no mixed conditions.
+
+Within each agent use identical model/build, project snapshot, tool versions, permissions, token/time limits, input prompt and fixtures; separate fresh sessions; randomize order and prevent leakage. Baseline must not read EAC instructions, experimental must have installed relevant skills. For activation tests record observed auto-selection without adding an explicit invocation to just one arm. If explicit invocation is evaluated, run separately and label it. Capture skill load evidence when exposed by host; otherwise activation is NOT TESTED. Record all failures including timeouts. Render/reopen artifacts in matching environments and blind reviewers to condition if possible. Evaluate actual output, not the agent's self-rating.
+
+Report paired deltas for hard-gate pass, quality, time and tokens by host; actual denominators; not-tested and blocked cases; failure categories and regressions. No universal superiority from small sample. Re-run failed regressions after targeted fixes without erasing initial results. See [rubric](rubric.md) and [template](results-template.md).
